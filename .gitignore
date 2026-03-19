@@ -1,0 +1,8 @@
+.claude/
+__pycache__/
+*.pyc
+venv/
+.env
+*.Zone.Identifier
+Characters/*
+!Characters/.gitkeep
