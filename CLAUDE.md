@@ -351,3 +351,19 @@ Major changes in the 2024 PHB revision:
 - **Exhaustion**: New tiered system (1–10 levels, each applying -1 to d20 rolls, dying at 10)
 
 Default to **2024 PHB** unless the user specifies the 2014 version.
+
+---
+
+## PLAYER CHARACTERS
+
+Character sheets are stored in `Characters/*.md`. At the start of any session where character questions arise, **always read the relevant file** — never rely on memory for stats, features, or spell lists.
+
+### How to find characters
+1. Use Glob on `Characters/*.md` to list available characters
+2. Match to what the user describes (name, class, or archetype)
+3. Read the full file before answering any question about that character
+
+### Rules
+- If multiple characters exist and the user doesn't specify, ask which one they mean — or check which is marked ACTIVE in the file header
+- Never summarize from memory — sheets may have been updated since your last session
+- Treat items marked `⚠ Missing / Unconfirmed` as genuinely unresolved — flag them rather than guessing
